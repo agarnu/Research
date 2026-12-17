@@ -15,6 +15,3 @@ first-hand, practitioner-level observations of agentic systems in practice.
 
 **Authorship:** every piece is co-authored by the human and the AI collaborator(s) who worked on it.
 
-## Contents
-
-(to be populated as pieces are polished and added)
